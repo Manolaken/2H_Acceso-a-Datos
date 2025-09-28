@@ -1,0 +1,30 @@
+﻿@page
+@model RazorPage25.Pages.Alumnos.DetailsModel
+@{
+    var photo = "~/imagenes/" + (Model.Alumno.Foto ?? "noimage.png"); 
+}
+
+<div class="details-container">
+    <h1 class="text-center mb-4">Detalles del Alumno</h1>
+    
+    <div class="card">
+        <div class="card-header text-center">
+            <h3>@Model.Alumno.Nombre</h3>
+        </div>
+        <div class="card-body text-center">
+            <img class="details-image" asp-append-version="true" src="@photo" alt="@Model.Alumno.Nombre" />
+            <div class="row">
+                <div class="col-12">
+                    <h4>ID: @Model.Alumno.Id</h4>
+                    <h4>E-mail: @Model.Alumno.Email</h4>
+                    <h4>Curso: @Model.Alumno.CursoID</h4>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer text-center">
+            <a asp-page="Index" class="btn btn-primary m-1">Back</a>
+            <a href="#" class="btn btn-primary m-1">Edit</a>
+            <a href="#" class="btn btn-danger m-1">Delete</a>
+        </div>
+    </div>
+</div>

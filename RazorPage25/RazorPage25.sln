@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RazorPage25", "RazorPage25\RazorPage25.csproj", "{8A298E91-DF22-42F6-A15F-C00CB0DEC4D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modelos", "RazorPages.Modelos\Modelos.csproj", "{1690FFB3-0D1C-4837-86CE-200A8FFB0223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Services", "Services\Services.csproj", "{9EBF39A8-D399-46BF-86FC-733B7B81EB99}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A298E91-DF22-42F6-A15F-C00CB0DEC4D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A298E91-DF22-42F6-A15F-C00CB0DEC4D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A298E91-DF22-42F6-A15F-C00CB0DEC4D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A298E91-DF22-42F6-A15F-C00CB0DEC4D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1690FFB3-0D1C-4837-86CE-200A8FFB0223}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1690FFB3-0D1C-4837-86CE-200A8FFB0223}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1690FFB3-0D1C-4837-86CE-200A8FFB0223}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1690FFB3-0D1C-4837-86CE-200A8FFB0223}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EBF39A8-D399-46BF-86FC-733B7B81EB99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EBF39A8-D399-46BF-86FC-733B7B81EB99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EBF39A8-D399-46BF-86FC-733B7B81EB99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EBF39A8-D399-46BF-86FC-733B7B81EB99}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1B9B483-E7ED-4F97-96F9-03AB1A35710A}
+	EndGlobalSection
+EndGlobal

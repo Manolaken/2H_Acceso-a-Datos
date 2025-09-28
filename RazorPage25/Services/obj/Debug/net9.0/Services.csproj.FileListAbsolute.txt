@@ -1,0 +1,15 @@
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\bin\Debug\net9.0\Services.deps.json
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\bin\Debug\net9.0\Services.dll
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\bin\Debug\net9.0\Services.pdb
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\bin\Debug\net9.0\Modelos.dll
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\bin\Debug\net9.0\Modelos.pdb
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\Services.csproj.AssemblyReference.cache
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\Services.AssemblyInfoInputs.cache
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\Services.AssemblyInfo.cs
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\Services.csproj.CoreCompileInputs.cache
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\Services.csproj.Up2Date
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\Services.dll
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\refint\Services.dll
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\Services.pdb
+C:\Users\manue\Documents\ProyectosNET\RazorPage25\Services\obj\Debug\net9.0\ref\Services.dll
